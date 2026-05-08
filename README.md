@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20081056.svg)](https://doi.org/10.5281/zenodo.20081056)
 # Mushroom Substrate Gas Pasteuriser
 **Semester Project — Global Health Engineering, ETH Zürich**
 
